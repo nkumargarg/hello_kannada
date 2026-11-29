@@ -1,0 +1,2 @@
+Replace index.html at the repository root. Keep pictures/ unchanged. No CSS, JS or audio files are needed.
+Commit: Replace chapter scores with retry-until-correct practice
